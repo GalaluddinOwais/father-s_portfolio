@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cv
+
+Sitemap: https://owais-salman.example.com/sitemap.xml

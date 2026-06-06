@@ -1,0 +1,10 @@
+{
+  "name": "Owais Galal Affan Salman — Academic Portfolio",
+  "short_name": "Owais Salman",
+  "description": "Academic portfolio of a veterinary vaccine researcher and head researcher.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0070c4",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
