@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { FileText, Menu, X, Microscope } from "lucide-react";
+import { FileText, Menu, X, TestTube } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -66,7 +66,7 @@ export function Navbar() {
           onClick={() => setOpen(false)}
         >
           <span className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-br from-medical-500 to-medical-700 text-white shadow-sm">
-            <Microscope className="size-5" />
+            <TestTube className="size-5" />
           </span>
           <span className="hidden text-sm leading-tight sm:block">
             {t.hero.role}

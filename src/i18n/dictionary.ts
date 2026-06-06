@@ -162,8 +162,8 @@ export const dictionary = {
       formEmailPlaceholder: "you@example.com",
       formSubjectPlaceholder: "Subject of your inquiry",
       formMessagePlaceholder: "Write your message…",
-      formSuccess: "Thank you — your inquiry has been recorded (demo only).",
-      formNote: "This form is a frontend demonstration and does not send data.",
+      formSuccess: "Opening your email app to send the message…",
+      formNote: "Submitting opens your email app with the message ready to send.",
     },
     footer: {
       quote:
@@ -347,8 +347,8 @@ export const dictionary = {
       formEmailPlaceholder: "you@example.com",
       formSubjectPlaceholder: "موضوع استفسارك",
       formMessagePlaceholder: "اكتب رسالتك…",
-      formSuccess: "شكرًا لك — تم تسجيل استفسارك (عرض توضيحي فقط).",
-      formNote: "هذا النموذج توضيحي للواجهة الأمامية فقط ولا يرسل بيانات.",
+      formSuccess: "يتم فتح تطبيق البريد لديك لإرسال الرسالة…",
+      formNote: "عند الإرسال يفتح تطبيق البريد لديك والرسالة جاهزة للإرسال.",
     },
     footer: {
       quote: "«العلم هو الجسر بين المعرفة وحماية الحياة.»",

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Facebook, Linkedin, Microscope } from "lucide-react";
+import { Facebook, Linkedin, TestTube } from "lucide-react";
 import { useLanguage, useLocalized } from "@/i18n/language-provider";
 import { profile } from "@/data/profile";
 
@@ -26,7 +26,7 @@ export function Footer() {
           <div className="md:col-span-1">
             <div className="mb-4 flex items-center gap-2">
               <span className="flex size-9 items-center justify-center rounded-lg bg-medical-600 text-white">
-                <Microscope className="size-5" />
+                <TestTube className="size-5" />
               </span>
               <span className="font-bold text-white">{loc(profile.shortName)}</span>
             </div>
